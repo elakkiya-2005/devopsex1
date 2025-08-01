@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Attendance</title>
+    <style>
+        table { border-collapse: collapse; width: 50%; margin: 20px auto; }
+        th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+        th { background-color: #f2f2f2; }
+        input[type="checkbox"] { transform: scale(1.2); }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">Student Attendance Sheet</h2>
+    <form>
+        <table>
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Present</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>John Doe</td>
+                    <td><input type="checkbox" name="attendance_john"></td>
+                </tr>
+                <tr>
+                    <td>Jane Smith</td>
+                    <td><input type="checkbox" name="attendance_jane"></td>
+                </tr>
+                <tr>
+                    <td>Alex Lee</td>
+                    <td><input type="checkbox" name="attendance_alex"></td>
+                </tr>
+                <!-- Add more students as needed -->
+            </tbody>
+        </table>
+        <div style="text-align:center;">
+            <button type="submit">Submit Attendance</button>
+        </div>
+        </form>
+        </body>
+</html>
